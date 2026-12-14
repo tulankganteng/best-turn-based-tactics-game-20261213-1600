@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sawah Sentinels — Tides of the Terraces</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d2a26;
+    display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; cursor: pointer;
+    box-shadow: 0 12px 48px rgba(0,0,0,.5); border-radius: 8px; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Sawah Sentinels: a turn-based tactics game. Five sentinels defend flooded rice terraces on a 12 by 9 grid. Click a blue tile to move the active hero, then click a red enemy to attack, or use an ability."></canvas>
+<p id="status" role="status" aria-live="polite">Sawah Sentinels — Tides of the Terraces. Campaign, skirmish, daily seed and endless turn-based tactics on flooded rice terraces.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
